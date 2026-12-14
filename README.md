@@ -8,6 +8,7 @@ I build practical Python systems for data processing, automation, and applied AI
 
 | Project | What it shows |
 | --- | --- |
+| [Evidence Ops Agent](https://github.com/harshita802/evidence-ops-agent) | Policy-grounded invoice exception review with a read-only, tool-using agent, clause citations, human approval, and repeatable evals. Uses fictional cases. |
 | [Ops Reconcile Lab](https://github.com/harshita802/ops-reconcile-lab) | A runnable order/payment reconciliation workflow with validation, exception routing, tests, and an HTML report. Uses synthetic data. |
 | [Approval-first AI Email Triage](https://github.com/harshita802/approval-first-email-triage-demo) | Classifies fictional support messages, prepares drafts for human approval, and sends uncertain cases to manual review. |
 
