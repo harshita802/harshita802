@@ -1,16 +1,20 @@
-## Hi there 👋
+# Harshita Bajaj
 
-<!--
-**harshita802/harshita802** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**AI engineer · Data scientist**
 
-Here are some ideas to get you started:
+I build practical Python systems for data processing, automation, and applied AI. My work spans machine learning, LLM/RAG workflows, computer vision, and the reporting that makes a system useful to people.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Selected projects
+
+| Project | What it shows |
+| --- | --- |
+| [Ops Reconcile Lab](https://github.com/harshita802/ops-reconcile-lab) | A runnable order/payment reconciliation workflow with validation, exception routing, tests, and an HTML report. Uses synthetic data. |
+| [Approval-first AI Email Triage](https://github.com/harshita802/approval-first-email-triage-demo) | Classifies fictional support messages, prepares drafts for human approval, and sends uncertain cases to manual review. |
+
+## Tools and interests
+
+Python · SQL · machine learning · LLM/RAG · computer vision · data workflows · API automation · Databricks
+
+I hold Databricks machine learning certifications and am interested in AI, data, and automation opportunities with teams in the **US, UK, UAE, and Europe**.
+
+[Explore my repositories](https://github.com/harshita802?tab=repositories)
