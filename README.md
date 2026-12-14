@@ -9,6 +9,7 @@ I build practical Python systems for data processing, automation, and applied AI
 | Project | What it shows |
 | --- | --- |
 | [Europe Tender Radar](https://github.com/harshita802/europe-tender-radar) | Searches live EU TED procurement notices, ranks opportunities against user-supplied capabilities, and supports local RAG and a read-only tool agent. Includes a dated report linked to source notices. |
+| [HMRC Spend Lens](https://github.com/harshita802/hmrc-spend-lens) | Compares real UK government supplier-payment disclosures, checks source hashes and data quality, traces figures to published CSV rows, and offers citation-checked local RAG for research. |
 
 ## Tools and interests
 
